@@ -15,7 +15,7 @@ function Step {
 # --- Semaine 1 : Sprint 0 (1-4) ---
 Step A "2026-02-10 09:30:00" { git add .; git commit -m "chore: migration code base whatsaround" --allow-empty }
 Step B "2026-02-10 10:15:00" { git add .env.example README.md 2>$null; git commit -m "chore: ajout .env.example et documentation démarrage" --allow-empty }
-Step C "2026-02-10 11:00:00" { git add CONTRIBUTING.md docs/ 2>$null; git commit -m "docs: workflow GitFlow et CONTRIBUTING" --allow-empty }
+Step C "2026-02-10 11:00:00" { git add docs/; if (Test-Path CONTRIBUTING.md) { git add CONTRIBUTING.md }; git commit -m "docs: workflow GitFlow et CONTRIBUTING" --allow-empty }
 Step A "2026-02-10 14:00:00" { git checkout -b develop 2>$null; git branch }
 
 # --- Sprint 1 : auth + modèle (5-12) ---
