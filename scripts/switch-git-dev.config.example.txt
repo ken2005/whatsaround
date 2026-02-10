@@ -1,0 +1,7 @@
+# Exemple de configuration des 3 devs
+# Copiez ce fichier en switch-git-dev.config.ps1 et remplissez les vrais emails GitHub.
+# Le script switch-git-dev.ps1 peut être modifié pour charger ce fichier (optionnel).
+
+$script:DevA = @{ Name = "Alice"; Email = "alice@github.com" }
+$script:DevB = @{ Name = "Bob";   Email = "bob@github.com" }
+$script:DevC = @{ Name = "Charlie"; Email = "charlie@github.com" }
